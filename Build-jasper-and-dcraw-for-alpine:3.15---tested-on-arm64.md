@@ -7,7 +7,6 @@ RUN apk --update --no-cache add \
   autoconf \
   build-base \
   wget \
-  rsync \
   libjpeg \
   libtool \
   lcms2 \
