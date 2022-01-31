@@ -1,5 +1,7 @@
 dcraw.c can be found here: https://github.com/ncruces/dcraw/blob/master/dcraw.c
 
+tested on arm64
+
 ```
 FROM alpine:3.15
 
